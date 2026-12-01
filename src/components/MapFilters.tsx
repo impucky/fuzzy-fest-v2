@@ -8,7 +8,7 @@ import CalendarIcon from "../icons/calendar.svg?react";
 import FilterIcon from "../icons/filter.svg?react";
 
 import { useStore } from "@nanostores/react";
-import { defaultFilters, mapFiltersAtom, nowToEndOfYearRange } from "../nano/mapFiltersAtom";
+import { createDefaultFilters, mapFiltersAtom, nowToEndOfYearRange } from "../nano/mapFiltersAtom";
 import { dateString } from "../utils/dates";
 import { useState, useEffect, useRef } from "react";
 
@@ -19,20 +19,13 @@ export default function MapFilters({ year }: { year: number }) {
 
   function onFiltersToggle() {
     if (showFilters) {
-      mapFiltersAtom.set(defaultFilters);
+      mapFiltersAtom.set(createDefaultFilters(year));
     }
     setShowFilters(!showFilters);
   }
 
   useEffect(() => {
-    mapFiltersAtom.set({
-      ...defaultFilters,
-      dateRange: {
-        from: new Date(year, 0, 1),
-        to: new Date(year, 11, 31),
-        range: [1, 365],
-      },
-    });
+    mapFiltersAtom.set(createDefaultFilters(year));
   }, [year]);
 
   return (
@@ -100,7 +93,7 @@ function DateRange({ year }: { year: number }) {
     return date;
   }
 
-  function onDateChange(range: number[]) {
+  function onDateChange(range: [number, number]) {
     mapFiltersAtom.set({
       ...$filters,
       dateRange: {
@@ -125,7 +118,7 @@ function DateRange({ year }: { year: number }) {
         min={1}
         max={365}
         minStepsBetweenThumbs={1}
-        onValueChange={(range: number[]) => onDateChange(range)}
+        onValueChange={(range: [number, number]) => onDateChange(range)}
       >
         <Slider.Track className="relative h-full grow rounded-lg bg-[#182129] shadow-[inset_0_0_6px_rgba(0,0,0,0.6)]">
           <Slider.Range className="absolute h-full bg-[lightcoral] shadow-[inset_0_0_8px_rgba(0,0,0,0.8)]" />
@@ -146,7 +139,7 @@ export function Toggles({ year }: { year: number }) {
     mapFiltersAtom.set({
       ...$filters,
       showPast: !showPast,
-      dateRange: showPast ? nowToEndOfYearRange : defaultFilters.dateRange,
+      dateRange: showPast ? nowToEndOfYearRange : createDefaultFilters(year).dateRange,
     });
 
   const toggle = (key: "showIndoor" | "showOpenAir") =>
