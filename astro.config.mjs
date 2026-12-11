@@ -8,20 +8,11 @@ import svgr from "vite-plugin-svgr";
 import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
-  integrations: [
-    react({
-      babel: {
-        plugins: [
-          ["babel-plugin-react-compiler"],
-        ],
-      },
-    }),
-    icon(),
-    sitemap(),
-  ],
+  integrations: [react(), icon(), sitemap()],
   site: "https://fuzzyfest.live",
   vite: {
     plugins: [tailwindcss(), svgr()],
+    ssr: { noExternal: ["maplibre-gl"] },
   },
   prefetch: true,
 });

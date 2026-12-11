@@ -1,4 +1,6 @@
 import { Map as MapPane, Marker, Popup, useMap } from "@vis.gl/react-maplibre";
+import { setWorkerUrl } from "maplibre-gl";
+import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import Pin from "../icons/pin-fill.svg?react";
 import Attribution from "./Attribution";
 import MapFilters from "./MapFilters";
@@ -20,6 +22,8 @@ import darkmatter from "../darkmatter.json";
 import bright from "../bright.json";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "../global.css";
+
+setWorkerUrl(workerUrl);
 
 export default function Map({
   festivals,
