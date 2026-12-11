@@ -39,9 +39,8 @@ for (const file of festivalFiles) {
 
 const sorted = Object.fromEntries(Object.entries(bands).sort(([a], [b]) => a.localeCompare(b)));
 
-fs.writeFileSync(bandsPath, JSON.stringify(sorted, null, 2), "utf-8");
-
 if (newBands.size) {
+  fs.writeFileSync(bandsPath, JSON.stringify(sorted, null, 2) + "\n", "utf-8");
   console.log("Added new bands :");
   console.log([...newBands].sort().join("\n"));
 } else {

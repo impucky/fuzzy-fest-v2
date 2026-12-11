@@ -7,8 +7,13 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "bands": "tsx scripts/updateBands.ts",
+    "bands": "tsx scripts/update-bands.ts",
+    "years": "tsx scripts/check-years.ts",
     "slugs": "tsx scripts/slugs.ts"
+  },
+  "prepare": "simple-git-hooks",
+  "simple-git-hooks": {
+    "pre-commit": "pnpm years && pnpm bands && git add content/bands.json"
   },
   "dependencies": {
     "@astrojs/react": "7.1.10",
