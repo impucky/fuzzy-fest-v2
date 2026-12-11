@@ -1,0 +1,14 @@
+{
+  "name": "Doomstone Open Air",
+  "key": "doomstone-open-air",
+  "img": "./doomstone-open-air.webp",
+  "website": "https://kulturkombinat-bunker.de/projekte/doomstone/",
+  "country": "Germany",
+  "city": "Schwaan",
+  "lat": 53.94811378057203,
+  "lng": 12.038710356049327,
+  "indoor": false,
+  "startDate": "2027-07-17",
+  "endDate": "2027-07-17",
+  "lineup": []
+}

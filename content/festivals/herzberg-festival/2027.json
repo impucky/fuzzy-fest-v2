@@ -10,5 +10,18 @@
   "indoor": false,
   "startDate": "2027-07-29",
   "endDate": "2027-08-01",
-  "lineup": []
+  "lineup": [
+    "voyage-35",
+    "henge",
+    "the-magic-mumble-jumble",
+    "the-watch-plays-genesis",
+    "engin",
+    "fauna",
+    "dirty-sound-magnet",
+    "cinelli-brothers",
+    "legiana-collective",
+    "keshavara",
+    "polis",
+    "dope-purple"
+  ]
 }

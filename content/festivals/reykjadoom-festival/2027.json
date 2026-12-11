@@ -1,0 +1,23 @@
+{
+  "name": "ReykjaDoom Festival",
+  "key": "reykjadoom-festival",
+  "img": "./reykjadoom-festival.webp",
+  "website": "https://reykjadoom.com/",
+  "country": "Iceland",
+  "city": "Reykjavík",
+  "lat": 64.14872177816935,
+  "lng": -21.940220457676464,
+  "indoor": true,
+  "startDate": "2027-06-09",
+  "endDate": "2027-06-10",
+  "lineup": [
+    "ahab",
+    "daevar",
+    "cxviii",
+    "danarfregnir",
+    "glerakur",
+    "graveslime",
+    "mc-myasnoi",
+    "ultra-magnus"
+  ]
+}

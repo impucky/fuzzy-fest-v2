@@ -1,0 +1,14 @@
+{
+  "name": "Obsidian Dust",
+  "key": "obsidian-dust",
+  "img": "./obsidian-dust.webp",
+  "website": "https://obsidiandust.be/",
+  "country": "Belgium",
+  "city": "Brussels",
+  "lat": 50.85470323966327,
+  "lng": 4.366298097308854,
+  "indoor": true,
+  "startDate": "2027-05-15",
+  "endDate": "2027-05-16",
+  "lineup": []
+}

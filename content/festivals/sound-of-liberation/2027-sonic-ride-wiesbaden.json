@@ -10,5 +10,15 @@
   "indoor": true,
   "startDate": "2027-06-26",
   "endDate": "2027-06-26",
-  "lineup": []
+  "lineup": [
+    "fu-manchu",
+    "bongzilla",
+    "sasquatch",
+    "rotor",
+    "krake",
+    "khan",
+    "lurch",
+    "yeast-machine",
+    "lebenshilfe"
+  ]
 }

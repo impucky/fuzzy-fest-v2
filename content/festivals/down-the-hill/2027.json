@@ -1,0 +1,14 @@
+{
+  "name": "Down the Hill",
+  "key": "down-the-hill",
+  "img": "./down-the-hill.webp",
+  "website": "https://www.downthehill.be/",
+  "country": "Belgium",
+  "city": "Aarschot",
+  "lat": 50.963219001562685,
+  "lng": 4.932501940729927,
+  "indoor": false,
+  "startDate": "2027-08-20",
+  "endDate": "2027-08-21",
+  "lineup": []
+}

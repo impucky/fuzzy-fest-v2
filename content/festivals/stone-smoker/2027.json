@@ -1,0 +1,14 @@
+{
+  "name": "Stone Smoker Festival",
+  "key": "stone-smoker-festival",
+  "img": "./stone-smoker-festival.webp",
+  "website": "https://festival.stonesmoker.cz/",
+  "country": "Czechia",
+  "city": "Horní Řasnice",
+  "lat": 50.95757724196032,
+  "lng": 15.187673128826843,
+  "indoor": false,
+  "startDate": "2027-07-02",
+  "endDate": "2027-07-04",
+  "lineup": ["wucan", "the-walking-who", "apnea-ansambl", "trip", "rocky-and-his-bootlegs", "voodoo-garden"]
+}

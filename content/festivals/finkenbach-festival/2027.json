@@ -10,5 +10,16 @@
   "indoor": false,
   "startDate": "2027-08-06",
   "endDate": "2027-08-07",
-  "lineup": []
+  "lineup": [
+    "mars-mushrooms",
+    "epitaph",
+    "miller-anderson-band",
+    "alex-auer-y-banda",
+    "pristine",
+    "spiral-drive",
+    "leif-de-leeuw-band",
+    "kraan",
+    "my-sleeping-karma",
+    "guru-guru"
+  ]
 }

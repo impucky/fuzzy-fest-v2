@@ -10,5 +10,30 @@
   "indoor": true,
   "startDate": "2027-05-13",
   "endDate": "2027-05-15",
-  "lineup": []
+  "lineup": [
+    "antropoceno",
+    "a-place-to-bury-strangers",
+    "arab-strap",
+    "backxwash",
+    "bianca",
+    "dis-fig",
+    "doom-gong",
+    "dorthia",
+    "dragged-into-sunlight",
+    "fredlos",
+    "hanry",
+    "hemelbestormer",
+    "inter-arma",
+    "lack",
+    "maruja",
+    "messa",
+    "mizmor-mzmvr",
+    "mourir",
+    "omsorg",
+    "portal-pets",
+    "sadness",
+    "this-gift-is-a-curse",
+    "warning",
+    "windhand"
+  ]
 }

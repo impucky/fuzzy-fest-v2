@@ -1,0 +1,22 @@
+{
+  "name": "Monolit",
+  "key": "monolit",
+  "img": "./monolit.webp",
+  "website": "https://www.instagram.com/monolit_festival/",
+  "country": "Hungary",
+  "city": "Budapest",
+  "lat": 47.4599178458146,
+  "lng": 19.057275287037278,
+  "indoor": true,
+  "startDate": "2027-07-22",
+  "endDate": "2027-07-24",
+  "lineup": [
+    "make-them-suffer",
+    "atreyu",
+    "left-to-suffer",
+    "stoned-jesus",
+    "valley-of-thesun",
+    "wargasm",
+    "lifespark"
+  ]
+}

@@ -2,16 +2,14 @@
 import Layout from "../layouts/Layout.astro";
 import Spacer from "../components/Spacer";
 import Changelog from "../components/Changelog.astro";
-import { getFestivalsThisYear } from "../utils/content";
+import { getFestivalsByYear } from "../utils/content";
 
-const { total, remaining } = await getFestivalsThisYear();
+const fests = await getFestivalsByYear(2027);
 ---
 
 <Layout title="Fuzzy Fest - Stoner, Doom & Psych Rock Festivals in Europe">
   <section class="flex h-full w-full flex-col items-center gap-3 text-center text-white">
-    <h1
-      class="font-blt mt-4 text-4xl font-black text-[lightcoral] drop-shadow-[0px_5px_0_#724641] lg:text-5xl"
-    >
+    <h1 class="font-blt mt-4 text-4xl font-black text-[lightcoral] drop-shadow-[0px_5px_0_#724641] lg:text-5xl">
       FUZZY FEST
     </h1>
     <p class="text-xl">Welcome !</p>
@@ -20,30 +18,36 @@ const { total, remaining } = await getFestivalsThisYear();
       rock...
     </p>
     <p>
-      There are <b class="text-[lightcoral]">{total}</b> festivals listed for 2026 (<b
-        class="text-[lightcoral]">{remaining}</b
-      > remaining).
+      Only one listed festival left in 2026:{" "}
+      <a class="text-[lightcoral] underline transition hover:text-white" href={`/2026/buche-de-noel`}>
+        Bûche de Noël
+      </a>
     </p>
-    <p>Announcements are coming in for 2027! Time to grab early-bird tickets 😎</p>
+    <p>
+      Already <b class="text-[lightcoral]">{fests.length}</b> festivals updated for 2027
+    </p>
     <Spacer label="Start browsing :" />
-    <a class="text-xl text-[lightcoral] underline transition hover:text-white" href={`/2026`}
-      >2026 Festivals</a
-    >
-    <a class="text-xl text-[lightcoral] underline transition hover:text-white" href={`/2027`}
-      >2027 Festivals</a
-    >
+    <a class="text-xl text-[lightcoral] underline transition hover:text-white" href={`/2027`}>
+      2027 Festivals
+    </a>
     <Spacer />
     <p>
-      Suggestions and feedback welcome: IG <a
+      Suggestions and feedback welcome: IG{" "}
+      <a
         class="text-[lightcoral] underline transition hover:text-white"
-        href="https://www.instagram.com/raphael.pucky/">@raphael.pucky</a
-      > / Discord <span class="text-[lightcoral] underline transition hover:text-white">@pucky</span>
+        href="https://www.instagram.com/raphael.pucky/"
+      >
+        @raphael.pucky
+      </a>{" "}
+      / Discord <span class="text-[lightcoral] underline transition hover:text-white">@pucky</span>
     </p>
     <p>
       <a
         class="text-[lightcoral] underline transition hover:text-white"
-        href="https://github.com/impucky/fuzzy-fest-v2">Project source on Github</a
+        href="https://github.com/impucky/fuzzy-fest-v2"
       >
+        Project source on Github
+      </a>
     </p>
 
     <Spacer />

@@ -1,0 +1,24 @@
+{
+  "name": "Sonic Whip",
+  "key": "sonic-whip",
+  "img": "./sonic-whip.webp",
+  "website": "https://www.doornroosje.nl/festival/sonic-whip/",
+  "country": "Netherlands",
+  "city": "Nijmegen",
+  "lat": 51.84432425462978,
+  "lng": 5.854116671106721,
+  "indoor": true,
+  "startDate": "2027-05-07",
+  "endDate": "2027-05-08",
+  "lineup": [
+    "1000mods",
+    "a-place-to-bury-strangers",
+    "billiam-with-bass-drum-something-music",
+    "doom-gong",
+    "kanaan",
+    "kombynat-robotron",
+    "mclusky",
+    "meatdripper",
+    "wax-head"
+  ]
+}

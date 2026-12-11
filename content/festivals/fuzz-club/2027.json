@@ -2,7 +2,7 @@
   "name": "Fuzz Club",
   "key": "fuzz-club",
   "img": "./fuzz-club.webp",
-  "website": "https://www.effenaar.nl/nl/fuzzclub2026",
+  "website": "https://www.effenaar.nl/fuzzclub-2027",
   "country": "Netherlands",
   "city": "Eindhoven",
   "lat": 51.441692343905224,
@@ -10,5 +10,28 @@
   "indoor": true,
   "startDate": "2027-05-21",
   "endDate": "2027-05-22",
-  "lineup": []
+  "lineup": [
+    "the-brian-jonestown-massacre",
+    "allah-las",
+    "motrik",
+    "earthtongue",
+    "fomies",
+    "maquina",
+    "primitive-ring",
+    "the-underground-youth",
+    "black-doldrums",
+    "errorr",
+    "dion-lunadon",
+    "sick-man-of-europe",
+    "gnoomes",
+    "you-said-strange",
+    "acid-rooster",
+    "mirror-revelations",
+    "cult-of-dom-keller",
+    "the-cosmic-dead",
+    "skloss",
+    "the-heavenly-bodes",
+    "citizen-above-suspicion",
+    "spooky-eyes"
+  ]
 }

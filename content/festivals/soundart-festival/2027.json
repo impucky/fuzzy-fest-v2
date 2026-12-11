@@ -1,0 +1,23 @@
+{
+  "name": "SoundArt Festival",
+  "key": "soundart-festival",
+  "img": "./soundart-festival.webp",
+  "website": "https://www.facebook.com/events/4438558973073159",
+  "country": "Romania",
+  "city": "București",
+  "lat": 44.43811003666996,
+  "lng": 26.059523022855657,
+  "indoor": true,
+  "startDate": "2027-03-12",
+  "endDate": "2027-03-13",
+  "lineup": [
+    "triarii",
+    "fen",
+    "universe217",
+    "church-of-the-sea",
+    "black-reuss",
+    "seventh-station",
+    "altlut",
+    "no-humano"
+  ]
+}

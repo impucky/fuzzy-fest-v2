@@ -1,0 +1,31 @@
+{
+  "name": "Motocultor Festival",
+  "key": "motocultor-festival",
+  "img": "./motocultor-festival.webp",
+  "website": "https://www.motocultor-festival.com/",
+  "country": "France",
+  "city": "Carhaix",
+  "lat": 48.26994148832191,
+  "lng": -3.560419066670786,
+  "indoor": false,
+  "startDate": "2027-08-19",
+  "endDate": "2027-08-22",
+  "lineup": [
+    "conan",
+    "my-sleeping-karma",
+    "slomosa",
+    "blackwater-holylight",
+    "villagers-of-ioannina-city",
+    "dirty-sound-magnet",
+    "glowsun",
+    "godsleep",
+    "sons-of-arrakis",
+    "witchorious",
+    "the-ocean",
+    "russian-circles",
+    "sadness",
+    "agriculture",
+    "turbonegro"
+  ],
+  "partialLineup": true
+}

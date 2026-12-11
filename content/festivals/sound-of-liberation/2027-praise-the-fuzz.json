@@ -1,0 +1,14 @@
+{
+  "name": "Praise the Fuzz",
+  "key": "praise-the-fuzz",
+  "img": "./sound-of-liberation.webp",
+  "website": "https://soundofliberation.com/festivals/praise-the-fuzz",
+  "country": "Germany",
+  "city": "Würzburg",
+  "lat": 49.80162554957145,
+  "lng": 9.933062499998758,
+  "indoor": true,
+  "startDate": "2027-05-08",
+  "endDate": "2027-05-08",
+  "lineup": ["1000mods", "the-well", "krake", "malm", "cardiel", "pink-fuzz"]
+}

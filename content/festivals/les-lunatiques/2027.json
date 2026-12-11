@@ -1,0 +1,14 @@
+{
+  "name": "Les Lunatiques",
+  "key": "les-lunatiques",
+  "img": "./les-lunatiques.webp",
+  "website": "https://lunatiques-festival.fr/",
+  "country": "France",
+  "city": "Pacé",
+  "lat": 48.14897840827965,
+  "lng": -1.7745475742188448,
+  "indoor": true,
+  "startDate": "2027-10-01",
+  "endDate": "2027-10-02",
+  "lineup": []
+}
