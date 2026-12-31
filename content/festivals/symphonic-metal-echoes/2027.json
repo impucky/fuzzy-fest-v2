@@ -1,0 +1,23 @@
+{
+  "name": "Symphonic Metal Echoes",
+  "key": "symphonic-metal-echoes",
+  "img": "./symphonic-metal-echoes.webp",
+  "website": "https://symphonicmetalechoes.ro/",
+  "country": "Romania",
+  "city": "Alba Iulia",
+  "lat": 46.07190791653957,
+  "lng": 23.57347671436285,
+  "indoor": true,
+  "startDate": "2027-08-20",
+  "endDate": "2027-08-22",
+  "lineup": [
+    "stainthorpe-quail-deeks",
+    "necronautical",
+    "oltas",
+    "miserate",
+    "neun-welten",
+    "sad-whisperings",
+    "altlut",
+    "aeonian-sorrow"
+  ]
+}
